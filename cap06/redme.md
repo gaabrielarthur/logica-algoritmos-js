@@ -5,6 +5,7 @@ durante meus estudos de JavaScript.
 
 ## Conteúdos estudados
 
+
 - Manipulação de arrays
 - Métodos filter(), reduce() e map()
 - Eventos em JavaScript
