@@ -1,0 +1,49 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: azure;
+    padding: 40px;
+    /* Centraliza todos os elementos na tela */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;  /* Centraliza verticalmente */
+    min-height: 100vh;        /* Faz o body ocupar 100% da altura da janela */
+}
+
+h1 {
+    text-align: center;
+    margin: 0 auto 30px auto; /* Corrigido: centraliza o bloco e dá 30px abaixo */
+    padding: 5px 25px;       /* Dá um respiro interno para o texto não encostar na borda */
+    background-color: blueviolet;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 2px 8px;
+}
+
+/* Dica extra para alinhar o campo de senha e o botão */
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+input{
+    padding: 5px 25px;
+    box-shadow: 0 10px 10px;
+    border-radius: 20px;
+}
+h3{
+    display: flex;
+    background-color: blueviolet;
+    border-radius: 40px;
+    margin: 20px auto 5px auto;
+    padding: 20px;
+    flex-direction: column;
+
+}
