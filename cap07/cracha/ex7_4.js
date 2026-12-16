@@ -11,6 +11,7 @@ frm.addEventListener("submit", (e) => {
     let email = ""; // vai concatenar letras 
     const tam = partes.length;
 
+    
     for(let i = 0; i < tam - 1; i++){ // percorre cada item do vetor exeto o ultimo 
         email += partes[i].charAt(0); // e obtém a letra inicial de cada item 
     }
