@@ -51,7 +51,7 @@ frm.addEventListener("submit" , (e)=>{
         }
     }
 
-    resp.innerText= respota; //exibe a resposta
+    resp.innerText = respota; //exibe a resposta
     frm.inFruta.value = "*".repeat(fruta.length); // preenche com * , conforme tamanho 
 
     
