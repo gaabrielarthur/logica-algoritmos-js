@@ -25,7 +25,7 @@ npm install prompt-sync
 ## Demonstração / Testes
 ![Teste mostrando se atende aos critérios](assets/image%20copy.png)
 
-# Exercício 7.11 — espaçamento com asteriscos 
+# Exercício 7.10 — espaçamento com asteriscos 
 ### Exercício — Desenho de Árvore com Asteriscos
 
 Programa desenvolvido em JavaScript para desenhar uma árvore no terminal utilizando asteriscos (*), de acordo com a altura informada pelo usuário.
